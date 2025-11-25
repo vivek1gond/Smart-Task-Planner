@@ -1,4 +1,4 @@
-# Task Planner Application By Shakeel and Ayushi 🏦
+# Smart Task Planner Application By Vivek Gond 📋
 
 ## Technologies
 
@@ -21,6 +21,12 @@ This Task Planner App. provides following basic features
 4. delete tasks from tasks list.
 5. Currently Tasks are stored in Browsers local storage.
 
+## Author
+
+**Vivek Gond**
+- GitHub: [@vivek1gond](https://github.com/vivek1gond)
+- Repository: [Smart-Task-Planner](https://github.com/vivek1gond/Smart-Task-Planner)
+
 ## Info :clipboard:
 
 The code has been written into Javascript classes and following are the three major Classes in Project
@@ -33,11 +39,7 @@ The code has been written into Javascript classes and following are the three ma
 
 The Testing of The all Javascript classes and methods has been done Using Jest.js
 
-## Link to live Page :computer:
-
-Repo is Live at Netlify [Netlity Link](https://taskplanner229.netlify.app/)
-
-![Demo UI Page!](/demo.png "Landing Page")
+## Installation & Usage
 
 ### Install ⚙️
 

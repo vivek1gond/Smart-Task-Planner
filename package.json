@@ -1,7 +1,7 @@
 {
-  "name": "ToDoListApp",
+  "name": "smart-task-planner",
   "version": "1.0.0",
-  "description": "",
+  "description": "Smart Task Planner Application by Vivek Gond",
   "main": "script.js",
   "scripts": {
     "start": "parcel index.html",
@@ -10,15 +10,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shakeel229/ToDoListApp.git"
+    "url": "git+https://github.com/vivek1gond/Smart-Task-Planner.git"
   },
-  "keywords": [],
-  "author": "shakeel229",
+  "keywords": ["task-planner", "todo", "productivity"],
+  "author": "Vivek Gond",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/shakeel229/ToDoListApp/issues"
+    "url": "https://github.com/vivek1gond/Smart-Task-Planner/issues"
   },
-  "homepage": "https://github.com/shakeel229/ToDoListApp#readme",
+  "homepage": "https://github.com/vivek1gond/Smart-Task-Planner#readme",
   "devDependencies": {
     "@babel/core": "^7.11.1",
     "@babel/preset-env": "^7.11.0",
