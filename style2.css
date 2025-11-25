@@ -291,3 +291,133 @@ ul li:hover .linktitle {
 .hidden {
   visibility: hidden;
 }
+
+/* Theme transition */
+body,
+.titleHeader,
+.mainSection,
+.card,
+aside {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark theme specific styles */
+body.dark-theme {
+  background: #1a1a1a;
+}
+
+.dark-theme .titleHeader {
+  background-color: #0d0d0d;
+  color: #18a3fc;
+}
+
+.dark-theme .mainSection {
+  background: #2d2d2d;
+  color: #ffffff;
+}
+
+.dark-theme .card {
+  background: #3a3a3a !important;
+  color: #ffffff;
+}
+
+.dark-theme aside {
+  background-color: #0d0d0d;
+}
+
+.dark-theme .form-control {
+  background-color: #2d2d2d;
+  color: #ffffff;
+  border-color: #18a3fc;
+}
+
+.dark-theme .form-control:focus {
+  background-color: #3a3a3a;
+  color: #ffffff;
+}
+
+/* Modal styling improvements */
+.modal-header {
+  border-bottom: 2px solid #18a3fc;
+}
+
+.modal-footer {
+  border-top: 2px solid #e9ecef;
+}
+
+.modal-body h5 {
+  color: #18a3fc;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.modal-body a {
+  color: #18a3fc;
+  text-decoration: none;
+}
+
+.modal-body a:hover {
+  text-decoration: underline;
+}
+
+/* Report form styling */
+#reportForm .form-control:focus {
+  border-color: #18a3fc;
+  box-shadow: 0 0 0 0.2rem rgba(24, 163, 252, 0.25);
+}
+
+/* About modal styling */
+#aboutModal .modal-body {
+  padding: 30px;
+}
+
+#aboutModal ul {
+  padding-left: 20px;
+}
+
+#aboutModal ul li {
+  margin-bottom: 8px;
+}
+
+/* Improved button hover effects */
+.btn-primary:hover {
+  background-color: #0d82d1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-secondary:hover {
+  transform: translateY(-2px);
+}
+
+/* Sidebar navigation active state */
+.navi li.active {
+  background-color: #18a3fc;
+}
+
+.navi li.active .fa,
+.navi li.active .linktitle {
+  color: #ffffff;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Badge pulse animation */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.badge {
+  animation: pulse 2s infinite;
+}

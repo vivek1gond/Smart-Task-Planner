@@ -9,7 +9,7 @@ Following Technologies have been used to develop this Application
 3. Bootstrap
 4. JavaScript
 
-#### Application is Live here [Netlity Link](https://taskplanner229.netlify.app/)
+#### Application is Live here [Netlity Link](https://smart-task-planner-theta.vercel.app/)
 
 ## Features
 

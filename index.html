@@ -33,10 +33,10 @@
       
     <aside>
       <ul class="navi">
-      <li><div class="icons"><i class="fa fa-home"></div></i><div class="text-center linktitle">Home</div></li>
-      <li><div class="icons"><i class="fa fa-moon"></i></div><div class="linktitle">Theme</div></li>
-      <li><div class="icons"><i class="fa fa-bug"></i></div><div class="linktitle">Report Us</div></li>
-      <li><div class="icons"><i class="fa fa-user-friends"></i></div><div class="linktitle">About Us</div></li>
+      <li id="homeBtn"><div class="icons"><i class="fa fa-home"></div></i><div class="text-center linktitle">Home</div></li>
+      <li id="themeBtn"><div class="icons"><i class="fa fa-moon"></i></div><div class="linktitle">Theme</div></li>
+      <li id="reportBtn" data-toggle="modal" data-target="#reportModal"><div class="icons"><i class="fa fa-bug"></i></div><div class="linktitle">Report Us</div></li>
+      <li id="aboutBtn" data-toggle="modal" data-target="#aboutModal"><div class="icons"><i class="fa fa-user-friends"></i></div><div class="linktitle">About Us</div></li>
       </ul>
       </aside>
       <section class="mainSection" >
@@ -318,6 +318,110 @@
         </div>
       </div>
   
+    <!-- Report Us Modal -->
+    <div class="modal fade" id="reportModal">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header" style="background-color: #18a3fc; color: white;">
+            <h4 class="modal-title"><i class="fa fa-bug"></i> Report an Issue</h4>
+            <button type="button" class="close text-white" data-dismiss="modal">
+              <span>&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <form id="reportForm">
+              <div class="form-group">
+                <label for="reportName">Your Name:</label>
+                <input type="text" class="form-control" id="reportName" placeholder="Enter your name" required>
+              </div>
+              <div class="form-group">
+                <label for="reportEmail">Email:</label>
+                <input type="email" class="form-control" id="reportEmail" placeholder="Enter your email" required>
+              </div>
+              <div class="form-group">
+                <label for="reportIssue">Issue Type:</label>
+                <select class="form-control" id="reportIssue">
+                  <option>Bug Report</option>
+                  <option>Feature Request</option>
+                  <option>Performance Issue</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="reportDescription">Description:</label>
+                <textarea class="form-control" id="reportDescription" rows="4" placeholder="Describe the issue in detail..." required></textarea>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary" id="submitReport">Submit Report</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Us Modal -->
+    <div class="modal fade" id="aboutModal">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header" style="background-color: #18a3fc; color: white;">
+            <h4 class="modal-title"><i class="fa fa-user-friends"></i> About Smart Task Planner</h4>
+            <button type="button" class="close text-white" data-dismiss="modal">
+              <span>&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <div class="text-center mb-4">
+              <i class="fa fa-tasks" style="font-size: 60px; color: #18a3fc;"></i>
+              <h3 class="mt-3">Smart Task Planner</h3>
+              <p class="text-muted">Version 1.0.0</p>
+            </div>
+            <hr>
+            <h5><i class="fa fa-info-circle"></i> About This App</h5>
+            <p>Smart Task Planner is a modern, feature-rich task management application designed to help you organize your daily tasks efficiently. Built with cutting-edge web technologies, it provides a seamless experience for managing your to-do lists, tracking progress, and staying productive.</p>
+            
+            <h5 class="mt-4"><i class="fa fa-code"></i> Technologies Used</h5>
+            <ul>
+              <li>HTML5 & CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Bootstrap 4</li>
+              <li>Font Awesome Icons</li>
+              <li>Jest (for testing)</li>
+            </ul>
+
+            <h5 class="mt-4"><i class="fa fa-user"></i> Developer</h5>
+            <p><strong>Vivek Gond</strong></p>
+            <p>
+              <i class="fa fa-github"></i> GitHub: 
+              <a href="https://github.com/vivek1gond" target="_blank">@vivek1gond</a>
+            </p>
+            <p>
+              <i class="fa fa-code-branch"></i> Repository: 
+              <a href="https://github.com/vivek1gond/Smart-Task-Planner" target="_blank">Smart-Task-Planner</a>
+            </p>
+
+            <h5 class="mt-4"><i class="fa fa-star"></i> Features</h5>
+            <ul>
+              <li>Add, edit, and delete tasks</li>
+              <li>Filter tasks by status (TO-DO, In Progress, Review, Done)</li>
+              <li>Task categorization and organization</li>
+              <li>Local storage support</li>
+              <li>Responsive design for all devices</li>
+              <li>Dark/Light theme support</li>
+            </ul>
+
+            <div class="text-center mt-4">
+              <p class="text-muted">© 2025 Vivek Gond. All rights reserved.</p>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- Optional JavaScript -->
     <!-- jQuery first, then Popper.js, then Bootstrap JS -->
     <script src="./script.js"></script>
