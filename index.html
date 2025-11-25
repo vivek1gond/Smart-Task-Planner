@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+      integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
+      crossorigin="anonymous"
+    />
+    <!-- project local css file -->
+    <link rel="stylesheet" href="style2.css" />
+    <!-- font awesome library CSS -->
+    <link rel="stylesheet" href="awesome/css/all.css">
+
+    <title>Task Planner By Shakeel and Ayushi</title>
+  </head>
+  <body>
+    <div >
+      <h1 class="titleHeader">Task Planner</h1>
+    
+    </div>
+    
+    <div  style="height: 100vh; width: 100vw;">
+   
+      
+    <aside>
+      <ul class="navi">
+      <li><div class="icons"><i class="fa fa-home"></div></i><div class="text-center linktitle">Home</div></li>
+      <li><div class="icons"><i class="fa fa-moon"></i></div><div class="linktitle">Theme</div></li>
+      <li><div class="icons"><i class="fa fa-bug"></i></div><div class="linktitle">Report Us</div></li>
+      <li><div class="icons"><i class="fa fa-user-friends"></i></div><div class="linktitle">About Us</div></li>
+      </ul>
+      </aside>
+      <section class="mainSection" >
+        <div class="row">
+          <!-- first row start -->
+          <div class="col-md-6">
+            <button  class="AddNewBtn with-shadow colorStyle" data-toggle="modal" data-target="#NewTask" id="addTaskBtn" ><strong>Add New Task</strong></button>
+            <button class="button-three" data-toggle="modal"  data-target="#NewTask">Add New Task</button>
+            
+          </div>
+          <div class="col-md-6 offset-md-0" style="padding-left: 42px; margin-top: 25px;">
+            <button type="button" class="btn btn-primary doBadge">
+              TO DO <span class="badge badge-light badgeTodo">0</span>
+            </button>
+            <button type="button" class="btn btn-info progressBadge">
+              IN PROGRESS <span class="badge badge-light badgeInProgress" name="inProgress">0</span>
+              
+            </button>
+            <button type="button" class="btn btn-secondary reviewBadge">
+              REVIEW  <span class="badge badge-light ">0</span>
+              
+            </button>
+            <button type="button" class="btn btn-success doneBadge">
+              DONE  <span class="badge badge-light badgeDone">0</span>
+              
+            </button>
+          </div>
+         
+          <div class="col-md-6">
+ 
+            <h2 class="Padding20">Today's Tasks</h2>
+          </div>
+          <div class="col-md-4 offset-md-0 " style="padding-left: 42px;">
+            <div class="form-group">
+              <label for="Status"><h6>Display Tasks By Status</h6></label>
+              <select name="status" style="background-color: #96d3ec" class="form-control" id="tasksFilter">
+                <option value="All Tasks" selected ><i class="fa fa-th-list"></i>All Tasks</option>
+                <option value="TO-DO" >TODO</option>
+                <option value="In-Progress">In Progress</option>
+                <option value="Review">Review</option>
+                <option value="Done">Done</option>
+              </select>
+            </div>
+          </div>
+                   <div class="col-md-6 col-sm-12 ml-2" id= "task">
+            
+
+            <!-- first card of task visit doctor -->
+            <div class="card" id=cardA>
+              <div class="card-header" id="head1">
+                <h2 class="mb-0 text-left" style="text-decoration: none;">
+                  <button id="b1" class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                    <strong><h5 id ="crdtitle1" class="text-center" style="color: brown;">Visit Doctor</h5></strong> 
+                  </button>
+                </h2>
+              </div>
+              <div id="collapse1" class="collapse show" aria-labelledby="head1" >
+                <div class="card-body" style="width: rem;" >
+                  <h5 class="card-title">This is urgent!</h5>
+                  <ul class="list-group ">
+                    <li class="list-group-item" id ="assignedto1">Assigned to: Shakeel Anjum</li>
+                    <li class="list-group-item" id="time1">Time : 11:00 AM</li>
+                    <li class="list-group-item">
+                      <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                          Status
+                        </button>
+                        <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                          <a class="dropdown-item" href="#" style="z-index: 1 !important;">TO DO</a>
+                          <a class="dropdown-item" href="#" style="z-index: 1 !important;">In progress</a>
+                          <a class="dropdown-item" href="#"style="z-index: 1 !important;">REVIEW</a>
+                          <a class="dropdown-item" href="#"style="z-index: 1 !important;">DONE</a>
+                        </div>
+                      </div>
+                    </li>
+                    <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target = "#NewTask" id="Ebtn1">Edit</button>
+                      <button class="btn btn-danger"  id="delBtn">Delete</button></li>
+                   
+                    
+                  </ul>
+                  
+                </div>
+              </div>
+            </div>
+            <!-- ending of first card-body -->
+            <!-- second the card of task visit doctor -->
+          
+            <div class="card">
+              <div class="card-header" id="head1">
+                <h2 class="mb-0 text-left" style="text-decoration: none;">
+                  <button id="b1" class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                    <strong><h5 id ="crdtitle1" class="text-center" style="color:brown;">Dance class</h5></strong> 
+                  </button>
+                </h2>
+              </div>
+              <div id="collapse1" class="collapse " aria-labelledby="head1" >
+                <div class="card-body" style="width: rem;" >
+                  <h5 class="card-title">This is urgent!</h5>
+                  <ul class="list-group ">
+                    <li class="list-group-item" id ="assignedto1">Assigned to: Shakeel Anjum</li>
+                    <li class="list-group-item" id="time1">Time : 11:00 AM</li>
+                    <li class="list-group-item">
+                       <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                          Status
+                        </button>
+                        <div class="dropdown-menu" aria-labelledby="dropdownMenuButton" style="z-index: 1;">
+                          <a class="dropdown-item" href="#" style="z-index: 1;">TO DO</a>
+                          <a class="dropdown-item" href="#" style="z-index: 1;">In progress</a>
+                          <a class="dropdown-item" href="#" style="z-index: 1;">REVIEW</a>
+                          <a class="dropdown-item" href="#" style="z-index: 1;">DONE</a>
+                        </div>
+                      </div>
+                    </li>
+                    <li class="list-group-item editBtn"><button class="btn btn-primary" data-toggle="modal" data-target = "#NewTask" id="Ebtn1">Edit</button></li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </div>
+           
+           <!-- end of second card -->
+           
+          <!-- end of third card -->
+           </div>
+
+           <div class="col-md-5 col-sm-12 upcomingSection">
+            <h2 class="Padding20 ">Upcoming Tasks</h2>
+      
+               
+           <!-- Wednesday card -->
+           
+            <div class="card mx-4">
+              <div class="card-header" id="head11">
+                <h2 class="mb-0 text-left" style="text-decoration: none;">
+                  <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapse11" aria-expanded="false" aria-controls="collapse11">
+                    <strong><h3 style="text-decoration: none;">Wednesday</h3></strong> 
+                  </button>
+                </h2>
+              </div>
+              <div id="collapse11" class="collapse" aria-labelledby="head11" >
+                <div class="card-body" style="width: rem;" >
+                  <h5 class="card-title">Attend Conference</h5>
+                  <ul class="list-group ">
+                    <li class="list-group-item">Assigned to : Ayushi Karn</li>
+                    <li class="list-group-item"> Time : 11:00 AM</li>
+                    <li class="list-group-item">Status : TO DO</li>
+                    <li class="list-group-item"><button class="btn btn-primary">Edit</button></li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </div>
+             <!-- thursday card -->
+           
+            <div class="card mx-4">
+              <div class="card-header" id="head22">
+                <h2 class="mb-0 text-left" style="text-decoration: none;">
+                  <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapse22" aria-expanded="false" aria-controls="collapse22">
+                    <strong><h3 style="text-decoration: none;">Thursday</h3></strong> 
+                  </button>
+                </h2>
+              </div>
+              <div id="collapse22" class="collapse" aria-labelledby="head22" >
+                <div class="card-body" style="width: rem;" >
+                  <h5 class="card-title">Meet Adam</h5>
+                  <ul class="list-group ">
+                    <li class="list-group-item">Assigned to : Ayushi Karn</li>
+                    <li class="list-group-item"> Time : 11:00 AM</li>
+                    <li class="list-group-item">Status : TO DO</li>
+                    <li class="list-group-item"><button class="btn btn-primary">Edit</button></li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </div>
+          
+          <!-- end of thursday card -->
+          </div>
+          
+          
+
+        </div>
+        
+      </section>
+    
+    
+  </div>
+      <!-- Add New Task Form Starts here  -->
+
+      <div class="modal fade" id="NewTask" >
+        <div class="modal-dialog" data-backdrop = 'static' data-keyboard ="false">
+          <div class="modal-content" name='formModal'>
+            <div class="modal-header" name='formHeader'>
+              <h4 class="modal-title" name='formTitle'>New Task</h4>
+              <button type="button" class="formbtn close" data-dismiss="modal" id="close" name="close">
+                <span>&times;</span>
+              </button>
+            </div>
+            <div class="modal-body">
+              <form id="form" name='taskForm' class="form" data-edited="false" data-editIndex="">
+                <div id="onSubmitCheck"></div>
+                <div class="form-group " id="title">
+                  <label for="Title">Subject :</label>
+                  <input
+                    required
+                    name = "taskSubject"
+                    type="text"
+                    class="form-control "
+                    placeholder="The subject of task goes here"
+                    id="TitleField" 
+                     
+                      /><small class="msg"> </small>
+                </div>
+                
+                <div class="form-group "  id="desc">
+                  <label for="Description">Task Description :</label>
+                  <textarea
+                    name = "taskDescription"
+                    type="text"
+                    class="form-control"
+                    id="DescriptionField"
+                    placeholder="Give us detailed description of the task"
+                    value="station"
+                    required
+                  ></textarea>
+                  <small class="msg"> </small>
+                </div>
+                <div class="form-group" id="assignTo">
+                  <label for="Assignee">Assigned to :</label>
+                  <input
+                    name = "taskAssignee"
+                    type="text"
+                    class="form-control"
+                    placeholder="name of assignee "
+                    id="AssigneeField" 
+                    value=""
+                    required
+
+                  /><small class="msg"> </small>
+                </div>
+                <div class="form-group">
+                  <label for="Status">Status :</label>
+                  <select name="taskStatus" style="background-color: #96d3ec" class="form-control" id="status">
+                    <option value="TO-DO" >TODO</option>
+                    <option value="In-Progress">In Progress</option>
+                    <option value="Review">Review</option>
+                    <option value="Done">Done</option>
+                  </select>
+                </div>
+                <div class="form-group" id="dueDate">
+                  <label for="Date :">Date :</label>
+                  <input class="form-control"
+                    name = "taskDate"
+                    type="date"
+                    name="date"
+                    value=""
+                    id="date"
+                  ></input><small class="msg"> </small>
+                </div>
+                <div class="form-group">
+                  <label for="Time :">Time :</label>
+                  <input class="form-control"
+                    type="time"
+                    name='taskTime'
+                    value=""
+                    id="time" 
+                  ></input><div ></div>
+                </div>
+              </form>
+            </div>
+            <div class="modal-footer" name='formFooter'>
+                  <button   type ="reset" name='resetBtn' class="btn btn-warning formbtn"  id="reset">Reset</button>
+                  <button  type="button" name='cancelBtn' class="btn btn-danger formbtn" data-dismiss="modal" id ="cancel" >Cancel</button>
+                  <button  type="button" name='submitBtn' class="btn btn-primary formbtn" data-dismiss="modal" id ="submit">Submit</button>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+  
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="./script.js"></script>
+    <script
+      src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+      integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+      integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+      integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
